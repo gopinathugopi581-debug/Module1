@@ -22,8 +22,11 @@ else:
 
 ## Output
 Enter a number: 15
+
 ODD
+
 Enter a number: 24
+
 EVEN
 
 ## Result
